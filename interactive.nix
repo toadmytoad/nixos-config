@@ -6,9 +6,10 @@
     wget
     jq
     python3
+    openssl
     htop
-    pkgs.zellij
-    pkgs.corn-cli
+    zellij
+    corn-cli
   ];
 
   programs = {
